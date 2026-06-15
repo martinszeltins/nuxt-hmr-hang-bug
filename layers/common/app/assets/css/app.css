@@ -1,0 +1,3 @@
+@layer theme, base, zero-tooltip, app, components, utilities;
+
+@import "./utilities/tailwind.css";
